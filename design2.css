@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: poppins,sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: #001e4d;
+}
+.app{
+    background: bisque;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+}
+#demo{
+    background-color: rgb(255, 106, 0);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    height: 50px;
+    width: 550px;
+    padding-top: 10px;
+}
+
+/*** thoughts ***/
+#demo2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    color: #212121;
+    padding: 10px;
+  }
+  a{
+    text-decoration: none;
+    color:#d3eccd ;
+
+  }
+#butt1{
+   background-color:#06923e;
+   border: 4ps solid #0a0c0a;
+   border: 2px;
+   margin: 12px;
+   height: 70px;
+   width: 400px;
+   border-radius: 10px;
+   justify-content: space-evenly;
+  cursor: pointer;
+  transition-duration: 0.4s;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-size-adjust: 20px;
+  font-size: 30px;
+    transition: transform 0.3s,box-shadow .3s;
+            }
+            #butt1:hover{
+                transform: scale(1.05);
+            }
+            @keyframes fadeIn{
+                form{
+                    opacity: 0;
+                    transform: translateY(10px);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title></head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        border-radius: border-box;
+    }
+  body { 
+        background-repeat:no repeat;
+       background-size:100% 100%;
+       background-image: cover;
+      height:0%;
+      background-color: #3E5879;
+        }
+   .login-body{
+                 height:450px;
+                 max-width: 350px;
+                  margin: 30px;
+                  margin: 100px auto 0;
+                  border-radius: 20px;
+                  padding:0px;
+                  background-color: white;
+                 justify-content:center;
+                 align-items: center; 
+                 text-align: center;
+                 border: solid 2px black;  
+                transition: border-color 0.4s ease;
+                box-shadow: 0px 6px 10px rgba(70, 70, 72, 0.2);
+                
+   }
+  
+   .form_name_decor{
+      margin: 9px;      
+   }
+   input{
+    margin: 6px;
+    height: 25px;
+    width: 250px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     transition: border-color 0.4s ease;
+    box-shadow: 0px 4px 8px rgba(127, 128, 133, 0.2);
+   }
+   i{
+    border: 2px solid rgb(40, 39, 39);
+    padding: 3px;
+   }
+   button{
+    height:35px ;
+    width: 200px;
+    text-decoration: 7px bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 7px;
+    align-items: center;
+    background-color: #296d44;
+    color: whitesmoke;
+     transition: border-color 0.4s ease;
+    box-shadow: 0px 4px 8px rgba(119, 119, 121, 0.2);
+   }
+     button:hover{
+                transform: scale(1.05);
+            }
+            @keyframes fadeIn{
+                form{
+                    opacity: 0;
+                    transform: translateY(10px);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+</style>
+<body>
+    <div class="login-body">
+        <div class="logo" > <img alt="img of logo" src="shahu.jpg" id="logo2">
+               <p>Shiv chhatrati shiksha santha's</p>
+                 <p>RAJARSHI SHAHU MAHAVIDYALAYA,LATUE<br>(AUTONOMOUS)</p></div>
+               <div class="form_name_decor"><h2>login Form</h2></div>
+      <form method="post" action="frontpage.html" class="text-design" onsubmit="myfun()">
+        <div for="Username"><i class="fa-solid fa-user"></i>
+           <input type="text"autocomplete="name" name="Username" id="name" placeholder="  Enter Username">
+        </div>
+        <div for="password"><i class="fa-solid fa-eye"></i>
+            <input type="name" autocomplete="new-password" name="password" id="password" placeholder="  Enter password">
+         </div>
+        <div id="sign_btn"><button onclick="myfun()" type="submit">Login</button>  
+         </div>
+     </form>
+
+<script>
+  function myfun(){
+  document.getElementById("sign_btn").addEventListener("click",()=>{
+  //function checklogin() {
+
+  let user=document.getElementById("name").value;
+  let pass=document.getElementById("password").value;
+   window.onclick = function(action){
+ if (user=="" ||pass==""){
+  alert("field are mendatory");
+  return false;
+ }
+
+  else if(user==="rsml" && pass==="123456"){
+       window.location.href = "frontpage.html";
+       return true;
+  }
+else{
+     console.log("Login Failed");
+      alert(" Incorrect Username Or Password. Please try again.");
+      return false;
+}
+} 
+   });
+}
+myfun();
+</script>
+</body>
+</html>
+

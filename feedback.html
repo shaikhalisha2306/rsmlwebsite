@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+ <html lang="en">
+<head> 
+     <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+         <title>Feedback form</title>
+    </head>
+       <style>
+               *{
+             margin: 0;
+              padding: 0;
+             font-family: poppins,sans-serif;
+              box-sizing: border-box;
+        }
+            body{
+                 background-repeat:no repeat;
+                 background-size:100% 100%;
+                 background-image: cover;
+                 background:#dbdee2 ;
+            }
+            .body{
+                 background-color:#213555;
+                 height: 750px;
+                 color:#dbdee2;
+                 max-width: 550px;
+                  margin: 30px;
+                 width: 100%;
+                  margin: 100px auto 0;
+                  border-radius: 20px;
+                  padding:30px;
+                 justify-content:center;
+                 align-items: center;    
+                 box-shadow: 0px 10px 30px rgb(0,0,0,0.2);
+                 animation: fadeIn 1s ease-in-out;
+            }
+            h1{
+               font-size:x-large; 
+                color: rgb(32, 31, 31);
+                padding:8px;
+                height: 60px;
+                padding-top: 15px;
+                margin-top: 1px;
+                margin: 5px;
+                text-align: center;
+                background-color:#dbdee2;
+                border-radius: 5px;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+            }
+
+        
+            .text-design{
+                width: auto;
+                padding:5px ;
+                margin-top: 13px;
+                margin-bottom: 20px; 
+                font-size: 20px;
+                 color:#dbdee2;
+                justify-content: space-evenly;
+            }
+            
+            .text-design input,
+            .text-design select,
+            .text-design textarea{
+                padding: 15px;
+                margin-top:8px;
+                margin-right: 5px;
+                align-items: center;
+                width:90%;
+                border-radius: 8px;
+                border: 1px solid #06923e;
+                transition: border-color 0.4s ease;
+                box-shadow: 0px 4px 8px rgb(78,84,200,0.2);
+            }
+            .text-design input,
+            .text-design textarea{
+                height: 1px;
+                 padding: 20px;
+            }
+            .text-design textarea{
+                height: 90px;     
+            }
+           
+            #submit{
+                padding: 12px;
+                width: 400px;
+                margin-left: 20px;
+                font-size: 16px;
+                font-weight: bold;
+                background-color:#dbdee2;
+                color: rgb(51, 50, 50);
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px
+                ;
+                transition: transform 0.3s,box-shadow .3s;
+            }
+            #btn:hover{
+                transform: scale(1.05);
+            }
+            @keyframes fadeIn{
+                form{
+                    opacity: 0;
+                    transform: translateY(10px);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            
+        </style>
+        <body>
+            <script src="feedback.js"></script>
+        <div class="body">
+         <div class="text-design">
+          <h1><div id="icon"> <i class="fa-solid fa-comments"></i> Share Your Feedback</div></h1>
+         </div>
+        <h3>We'd love to hear your thoughts and improve based on your suggestions!</h3>
+       <form  action="feedback2.php" method="POST" class="Feedback-body"  onsubmit="myfun()">
+        <div class="text-design">
+        <div for="name"><i class="fa-solid fa-user"></i> Name</div>
+        <input type="text" autocomplete="name" name="name" id="name" placeholder="Enter Your Name">
+        </div>
+        <div class="text-design">
+        <div for="Number"><i class="fa-solid fa-phone"></i> Number </div>
+        <input type="number"  name="number" id="number" placeholder="Enter Your Number">
+        </div>
+        <div class="text-design">
+        <label for="myselect" ><i class="fa-solid fa-star"></i> Select a Rating</label>
+        <select name="rating" id="myselect" required>
+            <option value=""disabled selected>select a Rating</option>
+            <option value="5">Excellent</option>
+            <option value="4">Good</option>
+            <option value="3">Average</option>
+            <option value="2">poor</option>
+            <option value="1">Bad</option>
+        </select>
+        </div>
+        <div class="text-design">
+            <div for="comments"><i class="fa-solid fa-comment"></i> Comments</div>
+            <textarea  name="comment"id="comments" placeholder="Write Your Message......" rows="7"></textarea>
+        </div>
+       <div class="text-design">
+            <button type="submit" id="submit" onclick="myfun()" ><i class="fa-solid fa-paper-plane"></i>Submit Feedback</button>
+        </div>
+       </form>
+       
+    </body>    
+</html>
